@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "onlineSignatures": 1536,
-    "paperSignatures": 873,
-    "totalSignatures": 2409,
-    "fetchedAt": "2026-12-02T20:41:26.061Z"
-  },
-  {
     "date": "2026-12-03",
     "onlineSignatures": 1536,
     "paperSignatures": 873,
@@ -103,5 +96,12 @@
     "paperSignatures": 873,
     "totalSignatures": 2411,
     "fetchedAt": "2026-12-17T17:07:25.055Z"
+  },
+  {
+    "date": "2026-12-18",
+    "onlineSignatures": 1538,
+    "paperSignatures": 873,
+    "totalSignatures": 2411,
+    "fetchedAt": "2026-12-18T14:46:40.838Z"
   }
 ]
